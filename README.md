@@ -79,5 +79,4 @@ python prepare_gallery.py --dataset-dir "path/ke/dataset"
 ## Penulis
 
 Tricahyo Diqolbu dan M. Rayhan Shaffarukhan Alkamaly
-Dosen pembimbing: Agus Eko Minarno
-Departemen Informatika, Fakultas Teknik, Universitas Muhammadiyah Malang
+Prodi Teknik Informatika, Fakultas Teknik, Universitas Muhammadiyah Malang
